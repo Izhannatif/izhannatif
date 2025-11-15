@@ -11,3 +11,5 @@
 ![](https://github-readme-stats.vercel.app/api?username=izhannatif&theme=ocean_dark&hide_border=false&include_all_commits=true&count_private=true)<br/>
 ![](https://nirzak-streak-stats.vercel.app/?user=izhannatif&theme=ocean_dark&hide_border=false)<br/>
 ![](https://github-readme-stats.vercel.app/api/top-langs/?username=izhannatif&theme=ocean_dark&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
+---
+[![](https://visitcount.itsvg.in/api?id=izhannatif&icon=4&color=8)](https://visitcount.itsvg.in)
